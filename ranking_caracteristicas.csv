@@ -1,0 +1,8 @@
+variable,tipo,relevancia,p_valor,significativa (p<0.05)
+monto_alquiler,numérica,2382.4815890381237,2.9429643393261616e-139,True
+monto_gasto,numérica,62.56658433588641,5.944274406769459e-14,True
+id_empleado,categórica,1.3841543580727478,0.23028960393183445,False
+sucursal,categórica,0.626414714930152,0.679749448985755,False
+tipo_vehiculo,categórica,0.3819536256201897,0.821474576727919,False
+tipo_cliente,categórica,0.04090013454578543,0.9599307223448074,False
+dias_alquiler,numérica,0.0010474729139084728,0.9742042002392205,False

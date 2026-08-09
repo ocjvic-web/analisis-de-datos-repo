@@ -1,0 +1,338 @@
+id_alquiler,sucursal,tipo_vehiculo,tipo_cliente,dias_alquiler,monto_alquiler,monto_gasto,fecha,id_empleado
+1000,queretaro centro,Coche,individual,4.0,2147.7,686.4,01-15-2026,E005
+1001,queretaro centro,coche,,1.0,73946.34,10855.74,11-05-2025,E001
+1002,CDMX  Norte,MOTO,,4.0,1995.33,623.38,24/01/2026,
+1003,CDMX Norte,MOTO,,7.0,2507.36,266.22,2025-02-22,E001
+1004,Puebla,Coche,individual,7.0,1393.39,216.01,08-24-2025,E005
+1005,queretaro centro,Remolque,Individual,,1432.38,273.98,2025-10-23,E002
+1006,queretaro centro,Coche,Empresarial,5.0,-28.78,-5.39,14/07/2025,E003
+1007,,MOTO,individual,3.0,2465.26,699.04,2025-12-26,e001
+1008,queretaro centro,coche,Empresarial,,1500.37,314.94,2025-05-19,e001
+1009,CDMX  Norte,MOTO,individual,1.0,,,2025-07-25,E003
+1010,queretaro centro,Moto,individual,4.0,2825.95,451.88,08-23-2025,E002
+1011,Guadalajara,Moto,Empresarial,,1641.96,417.5,2026-04-05,E005
+1012,Puebla,Camioneta,Empresarial,3.0,1418.93,400.51,17/03/2026,E001
+1013,CDMX Norte,MOTO,Empresarial,10.0,1877.65,283.82,08-28-2025,E005
+1014,Guadalajara,coche,Individual,2.0,1379.55,421.14,2026-01-29,e001
+1015,Monterrey,Coche,individual,10.0,,,03-25-2026,e001
+1016,Guadalajara,coche,Empresarial,,1084.91,269.66,2026-03-07,e001
+1017,CDMX  Norte,Moto,individual,3.0,1686.77,186.08,04-16-2026,E001
+1018,Monterrey,Remolque,Individual,2.0,1639.38,489.78,2025-05-03,E001
+1019,CDMX  Norte,coche,Individual,2.0,2072.54,401.06,01-28-2026,E002
+1020,CDMX Norte,MOTO,,,3744.82,582.16,08-05-2025,E002
+1021,CDMX  Norte,MOTO,individual,10.0,2635.55,1030.17,2026-04-06,E005
+1022,,Coche,Empresarial,4.0,,,04-28-2025,E005
+1023,CDMX  Norte,Coche,Individual,1.0,2417.23,910.24,2025-02-06,E005
+1024,CDMX  Norte,Camioneta,,4.0,1719.05,372.35,10-23-2025,E004
+1025,CDMX  Norte,,,10.0,1589.23,288.29,2025-07-01,E004
+1026,Puebla,Remolque,Individual,2.0,1477.55,272.28,08/05/2025,E002
+1027,CDMX  Norte,coche,,3.0,2539.99,667.53,24/03/2026,E001
+1028,,,Individual,1.0,2026.86,248.02,12/05/2026,E001
+1029,CDMX  Norte,Moto,,-1.0,1530.44,606.16,26/03/2025,E004
+1030,Querétaro Centro,Remolque,individual,-1.0,1326.15,134.81,02-06-2026,E005
+1031,,Moto,Empresarial,5.0,2228.17,767.91,10-05-2025,E001
+1032,Monterrey,Coche,Individual,-1.0,2521.7,835.64,30/01/2025,E005
+1033,queretaro centro,,Empresarial,2.0,2451.9,299.66,26/07/2025,E001
+1034,CDMX  Norte,coche,Individual,2.0,1212.55,435.22,06-11-2025,E003
+1035,CDMX  Norte,MOTO,individual,4.0,1583.55,454.46,06-03-2025,E004
+1036,Monterrey,,Individual,1.0,1464.58,283.1,07/02/2025,E005
+1037,CDMX  Norte,coche,individual,3.0,1670.04,329.92,09/07/2025,E003
+1038,CDMX Norte,Remolque,individual,,85488.51,20659.54,2026-04-23,e001
+1039,queretaro centro,Moto,individual,2.0,2749.37,373.58,20/05/2025,E003
+1040,CDMX  Norte,MOTO,individual,4.0,2481.07,665.88,09-08-2025,E003
+1041,Querétaro Centro,Coche,,5.0,2356.92,780.82,23/11/2025,E003
+1042,CDMX Norte,MOTO,,,4160.61,949.71,08/02/2025,e001
+1043,CDMX Norte,coche,Individual,7.0,1155.73,124.39,22/01/2025,E003
+1044,Monterrey,,Individual,7.0,806.87,203.79,01/07/2025,
+1045,Puebla,coche,Empresarial,4.0,2529.74,941.75,28/03/2026,E004
+1046,Querétaro Centro,Moto,individual,10.0,1425.91,465.8,17/05/2025,E002
+1047,queretaro centro,Remolque,Individual,-1.0,753.46,127.06,2025-06-29,E003
+1048,CDMX  Norte,Moto,Individual,4.0,1651.49,245.03,11/05/2026,
+1049,Guadalajara,Camioneta,,,,,2025-04-02,E005
+1050,Guadalajara,Coche,Individual,10.0,2440.78,832.55,2025-11-07,E005
+1051,queretaro centro,Remolque,Empresarial,5.0,2030.13,316.64,04-19-2026,
+1052,CDMX  Norte,Camioneta,,2.0,1867.95,639.27,06-10-2025,e001
+1053,queretaro centro,MOTO,individual,,2478.05,913.97,2025-12-23,E003
+1054,CDMX Norte,Moto,,10.0,1308.56,220.34,10-19-2025,E003
+1055,Puebla,coche,Individual,5.0,1570.64,358.31,11-07-2025,e001
+1056,Monterrey,Remolque,,-1.0,2007.28,204.91,03-28-2025,e001
+1057,queretaro centro,Camioneta,individual,2.0,1982.74,502.08,06-08-2025,E002
+1058,CDMX  Norte,Moto,Individual,1.0,809.24,110.02,22/08/2025,E004
+1059,CDMX  Norte,MOTO,,-1.0,1505.55,303.04,01-03-2025,
+1060,queretaro centro,,,4.0,1687.1,431.29,08-26-2025,E001
+1061,CDMX  Norte,,Individual,-1.0,2082.84,647.57,10-14-2025,E005
+1062,Monterrey,,,,1980.29,769.81,2026-04-05,E002
+1063,,Remolque,individual,4.0,1747.89,306.82,09-06-2025,e001
+1064,CDMX  Norte,Camioneta,,2.0,456.86,84.73,2025-06-13,E005
+1065,queretaro centro,Moto,Empresarial,4.0,1781.44,197.86,02/02/2025,E004
+1066,Puebla,Camioneta,,10.0,1842.16,212.67,2026-04-09,
+1067,Querétaro Centro,,,-1.0,61145.86,22775.6,2026-03-13,
+1068,Puebla,coche,Empresarial,-1.0,1397.7,345.0,19/07/2025,E003
+1069,Puebla,MOTO,Empresarial,-1.0,1504.95,595.5,01-14-2025,E004
+1070,Querétaro Centro,Coche,,3.0,2337.11,767.71,2025-07-14,E003
+1071,CDMX  Norte,Remolque,individual,7.0,995.15,170.46,2025-05-10,
+1072,queretaro centro,Remolque,Individual,,1238.72,358.85,29/11/2025,E001
+1073,Querétaro Centro,,Individual,4.0,,,03/05/2025,E002
+1074,,MOTO,Individual,4.0,2210.8,280.96,2025-03-27,E005
+1075,queretaro centro,,Empresarial,5.0,,,2025-10-22,e001
+1076,Puebla,Remolque,Empresarial,2.0,1454.6,226.85,22/02/2025,e001
+1077,Guadalajara,,Individual,1.0,2446.21,274.54,2025-02-05,E005
+1078,Monterrey,Coche,,-1.0,2994.62,314.36,04-02-2026,
+1079,,MOTO,Empresarial,10.0,2411.51,611.63,05-19-2025,E005
+1080,,Remolque,,5.0,2254.36,343.36,23/05/2025,E004
+1081,CDMX  Norte,,,10.0,943.99,290.07,2025-04-04,E004
+1082,CDMX  Norte,Camioneta,individual,7.0,2234.38,315.62,2025-10-12,E001
+1083,CDMX  Norte,Coche,Empresarial,10.0,1687.34,341.38,09-01-2025,e001
+1084,,Remolque,Individual,2.0,1550.28,461.98,06/06/2025,e001
+1085,Monterrey,Remolque,individual,10.0,2189.29,755.67,2025-12-26,E004
+1086,Guadalajara,Camioneta,individual,4.0,2754.72,475.34,16/01/2026,E005
+1087,CDMX Norte,Moto,Empresarial,-1.0,3577.41,457.66,11-02-2025,E003
+1088,queretaro centro,,Empresarial,5.0,791.97,162.17,29/12/2025,E005
+1089,CDMX Norte,Camioneta,Individual,1.0,2633.51,836.89,23/11/2025,
+1090,,Coche,Individual,5.0,2232.35,279.58,10/05/2026,E001
+1091,Guadalajara,,,2.0,2651.95,393.78,23/10/2025,e001
+1092,Querétaro Centro,Moto,Empresarial,5.0,1958.4,201.24,01-27-2026,E004
+1093,CDMX  Norte,,,-1.0,2393.18,312.17,08-08-2025,E003
+1094,Querétaro Centro,coche,Individual,4.0,1922.38,591.26,22/03/2025,E002
+1095,CDMX Norte,coche,Individual,3.0,76078.45,12726.46,08-29-2025,E003
+1096,Querétaro Centro,Moto,individual,5.0,1117.72,220.88,04-30-2025,E003
+1097,CDMX  Norte,Remolque,Individual,,2350.96,761.59,2026-02-28,E002
+1098,queretaro centro,Coche,Empresarial,5.0,2474.36,735.59,2025-08-13,E001
+1099,,MOTO,individual,10.0,2088.95,565.05,2025-08-13,E001
+1100,Querétaro Centro,Remolque,individual,5.0,60608.09,10497.13,03-05-2026,
+1101,Querétaro Centro,,individual,1.0,1272.38,498.65,11-30-2025,E004
+1102,Guadalajara,Moto,,-1.0,2415.07,698.78,2025-06-20,E003
+1103,queretaro centro,,Empresarial,7.0,1632.28,552.43,04-29-2026,E004
+1104,Querétaro Centro,Remolque,Individual,7.0,3714.1,920.19,2026-03-19,E005
+1105,Querétaro Centro,MOTO,,10.0,1865.64,295.84,01-23-2026,E004
+1106,,,Individual,4.0,1125.89,120.8,2025-08-13,e001
+1107,,Coche,Individual,4.0,2484.03,729.41,10/10/2025,E004
+1108,queretaro centro,Moto,Individual,-1.0,1713.11,668.11,13/09/2025,e001
+1109,Guadalajara,coche,individual,10.0,2318.24,901.99,22/08/2025,E005
+1110,CDMX Norte,Remolque,Empresarial,,1483.28,319.69,22/05/2025,
+1111,Puebla,Camioneta,individual,1.0,2343.93,832.89,10-24-2025,e001
+1112,,,Empresarial,-1.0,1151.77,307.57,01-26-2026,E005
+1113,Puebla,Remolque,individual,4.0,1440.92,548.77,2025-04-30,
+1114,Puebla,Coche,individual,-1.0,2241.05,289.44,2025-12-06,
+1115,CDMX Norte,Remolque,Individual,3.0,3034.06,863.2,24/03/2026,
+1116,,Coche,,1.0,2540.2,818.53,05-12-2026,E002
+1117,queretaro centro,Remolque,individual,7.0,1835.95,567.5,13/03/2026,E003
+1118,Puebla,Camioneta,,,1128.69,212.28,12-17-2025,E003
+1119,CDMX  Norte,MOTO,Individual,10.0,2767.4,948.69,03-23-2026,E001
+1120,,Moto,individual,1.0,2013.11,752.85,2025-07-03,E003
+1121,Puebla,Moto,Empresarial,,1980.05,501.75,29/03/2025,E002
+1122,queretaro centro,coche,,4.0,2806.15,827.78,25/08/2025,e001
+1123,Guadalajara,Remolque,individual,1.0,1805.11,560.65,2025-12-13,E005
+1124,CDMX Norte,Coche,,7.0,1962.61,395.27,2025-12-20,E003
+1125,,,individual,4.0,1923.33,409.04,02/05/2025,E004
+1126,Monterrey,coche,individual,5.0,51437.69,12328.55,2025-05-21,E001
+1127,Querétaro Centro,coche,,5.0,1200.85,315.58,2025-04-23,e001
+1128,CDMX  Norte,coche,individual,3.0,2280.38,248.9,01-21-2025,E003
+1129,,Coche,individual,3.0,671.1,74.63,08-01-2025,E002
+1130,CDMX  Norte,Moto,individual,,1469.65,202.99,12/05/2025,
+1131,,,individual,7.0,2562.27,657.67,14/03/2025,
+1132,CDMX  Norte,,,,1299.29,372.72,16/05/2025,E005
+1133,queretaro centro,Remolque,individual,5.0,2275.72,285.84,2025-02-25,e001
+1134,CDMX  Norte,Remolque,Individual,,1831.9,480.31,02-02-2025,e001
+1135,,MOTO,individual,10.0,,,05/06/2025,E004
+1136,queretaro centro,Coche,Empresarial,,2754.4,1081.81,05-02-2026,e001
+1137,Puebla,coche,Empresarial,10.0,2380.14,606.67,07-28-2025,E003
+1138,Querétaro Centro,MOTO,individual,4.0,2533.61,459.22,2025-02-20,e001
+1139,Monterrey,coche,individual,1.0,1360.0,315.1,01/05/2026,
+1140,,Coche,Empresarial,1.0,1259.73,191.46,07/02/2026,E005
+1141,CDMX  Norte,Coche,Empresarial,4.0,2962.91,435.34,08/02/2026,E005
+1142,Querétaro Centro,Camioneta,Empresarial,3.0,2022.44,635.81,05/12/2025,
+1143,Querétaro Centro,Moto,Individual,7.0,671.44,200.13,2025-01-09,E002
+1144,Guadalajara,Coche,Empresarial,10.0,2064.11,585.21,2025-08-18,
+1145,Monterrey,coche,Individual,-1.0,2955.95,667.69,08/01/2026,
+1146,Guadalajara,Remolque,Individual,1.0,1288.48,421.79,2025-12-18,E001
+1147,,MOTO,,2.0,904.06,94.31,03/02/2025,E002
+1148,Guadalajara,coche,individual,10.0,1633.83,211.34,2025-09-16,E005
+1149,Puebla,Coche,Individual,,3110.4,769.78,2026-03-31,E002
+1150,Puebla,Camioneta,,10.0,893.54,205.65,2025-06-10,e001
+1151,Guadalajara,Camioneta,Empresarial,-1.0,1726.42,379.04,10/08/2025,E001
+1152,Monterrey,,Empresarial,,2880.15,327.16,06-18-2025,e001
+1153,queretaro centro,Remolque,individual,10.0,2726.28,579.02,2025-11-04,E003
+1154,Monterrey,Coche,Empresarial,3.0,1840.96,657.13,29/06/2025,
+1155,Monterrey,Coche,individual,4.0,3443.6,1024.84,11-11-2025,e001
+1156,Querétaro Centro,coche,individual,1.0,1658.28,457.24,2026-04-17,E003
+1157,Monterrey,Coche,Empresarial,3.0,1842.63,704.01,15/01/2026,e001
+1158,Querétaro Centro,Coche,Empresarial,10.0,471.84,138.24,2025-06-09,e001
+1159,Monterrey,,Individual,1.0,2696.38,640.33,12/12/2025,E001
+1160,Guadalajara,Remolque,,-1.0,2280.79,492.26,22/01/2026,E005
+1161,queretaro centro,Camioneta,,2.0,1849.68,718.34,2025-09-27,e001
+1162,Guadalajara,Coche,Empresarial,10.0,1459.5,285.61,04/06/2025,E002
+1163,CDMX Norte,,individual,5.0,,,08-09-2025,E002
+1164,CDMX Norte,Remolque,Empresarial,,1387.44,187.93,2025-02-06,E004
+1165,Querétaro Centro,Remolque,Individual,-1.0,2394.72,740.02,08-08-2025,E005
+1166,Puebla,MOTO,,5.0,,,2025-03-29,
+1167,,,individual,2.0,2015.11,645.89,2025-10-29,E004
+1168,queretaro centro,Remolque,individual,7.0,1359.21,208.27,19/09/2025,e001
+1169,queretaro centro,coche,Empresarial,7.0,2413.73,784.91,02-22-2026,E002
+1170,CDMX  Norte,Coche,Empresarial,5.0,548.63,182.65,02-08-2025,E002
+1171,,Remolque,,7.0,945.6,191.24,14/08/2025,E001
+1172,,Remolque,individual,5.0,2887.0,942.21,08/06/2025,E004
+1173,,Coche,Individual,7.0,1492.34,195.4,11/11/2025,E005
+1174,Puebla,Remolque,Individual,-1.0,1808.5,629.24,14/06/2025,E005
+1175,,coche,Empresarial,1.0,2451.65,480.56,2026-01-01,E001
+1176,CDMX Norte,Coche,Empresarial,-1.0,1632.54,168.56,03-23-2025,E003
+1177,Monterrey,Camioneta,,10.0,2397.78,891.05,09/02/2026,e001
+1178,Monterrey,Coche,individual,2.0,1610.27,619.98,2026-01-06,
+1179,CDMX Norte,Camioneta,Individual,3.0,1370.83,528.02,12-24-2025,e001
+1180,Puebla,Moto,Individual,5.0,3138.62,736.11,2026-02-21,E002
+1181,queretaro centro,MOTO,,,2545.66,478.49,02/05/2026,E002
+1182,Monterrey,,,4.0,2643.45,861.0,01/06/2025,
+1183,queretaro centro,coche,Individual,7.0,962.34,324.76,07-12-2025,E002
+1184,CDMX Norte,Moto,Empresarial,-1.0,1310.6,347.12,05-02-2025,E004
+1185,Guadalajara,,,4.0,1793.83,416.99,2026-04-08,
+1186,CDMX  Norte,Camioneta,,-1.0,1583.64,213.98,09-28-2025,E004
+1187,CDMX Norte,,Empresarial,3.0,2362.67,337.62,2026-03-24,E003
+1188,queretaro centro,MOTO,Individual,5.0,2229.69,290.61,2026-04-09,E005
+1189,CDMX Norte,,,2.0,2750.52,344.45,2026-03-29,E003
+1190,Querétaro Centro,Remolque,Individual,10.0,1496.69,518.69,11/07/2025,E002
+1191,Querétaro Centro,Camioneta,Individual,7.0,1942.68,605.87,2026-04-15,
+1192,,MOTO,Empresarial,-1.0,,,10/01/2025,E003
+1193,CDMX  Norte,,Empresarial,,1465.83,563.13,2025-02-26,
+1194,Guadalajara,Moto,individual,2.0,1297.09,432.12,08-23-2025,E001
+1195,queretaro centro,,,,72336.17,16439.6,03/01/2026,E002
+1196,Guadalajara,Remolque,Individual,7.0,1588.37,382.16,12-09-2025,E001
+1197,Monterrey,Coche,Individual,10.0,,,2025-07-11,E003
+1198,Querétaro Centro,Camioneta,Individual,7.0,2025.9,656.01,31/01/2026,E005
+1199,Monterrey,Moto,Individual,7.0,1220.94,335.77,02/03/2026,
+1200,,MOTO,,3.0,1723.87,320.15,2025-01-19,E003
+1201,CDMX  Norte,Coche,Empresarial,1.0,2081.2,750.44,2026-02-22,E005
+1202,,Camioneta,Individual,4.0,1956.86,239.01,20/03/2026,e001
+1203,Monterrey,Camioneta,Individual,7.0,1808.81,481.43,2026-04-04,E004
+1204,Monterrey,Moto,,-1.0,1817.16,524.83,2026-02-15,E001
+1205,Puebla,Coche,,3.0,2148.6,663.33,17/06/2025,e001
+1206,Guadalajara,Camioneta,,10.0,3307.23,910.46,2025-01-22,e001
+1207,Monterrey,coche,,5.0,1262.86,467.7,08/02/2025,e001
+1208,Puebla,Camioneta,Empresarial,1.0,3332.86,610.63,2025-01-18,E002
+1209,queretaro centro,Moto,individual,7.0,1234.19,193.07,03-20-2025,e001
+1210,,Camioneta,individual,-1.0,313.27,86.18,07-07-2025,E004
+1211,Monterrey,MOTO,individual,4.0,,,13/09/2025,E005
+1212,Puebla,coche,Individual,5.0,461.11,158.69,10/11/2025,E003
+1213,,Moto,Individual,3.0,2053.73,627.25,08-16-2025,E001
+1214,Monterrey,MOTO,individual,2.0,2319.37,522.96,2026-03-12,E002
+1215,CDMX Norte,,individual,,2833.66,1076.28,02/05/2025,
+1216,,Coche,individual,,1748.47,600.02,03-08-2025,E005
+1217,queretaro centro,Coche,individual,10.0,1602.45,634.86,07-30-2025,
+1218,Puebla,,Individual,3.0,2006.83,430.0,2025-08-27,e001
+1219,Monterrey,Moto,Empresarial,3.0,1031.86,403.43,02/03/2026,E001
+1220,CDMX Norte,Camioneta,Empresarial,3.0,1992.94,479.52,2026-05-01,E005
+1221,Guadalajara,,Individual,5.0,1995.11,447.79,2025-03-06,e001
+1222,Guadalajara,coche,Individual,,1723.96,619.62,03-20-2025,E002
+1223,Monterrey,,Individual,1.0,1761.16,605.61,05-16-2025,e001
+1224,CDMX  Norte,,,1.0,2861.36,1097.13,2025-11-25,E003
+1225,,Moto,,5.0,2018.72,716.43,14/08/2025,E004
+1226,,Remolque,Empresarial,7.0,1580.88,219.34,06-13-2025,e001
+1227,Monterrey,Remolque,Empresarial,7.0,680.61,262.86,27/08/2025,E001
+1228,Guadalajara,Remolque,Empresarial,3.0,841.99,253.87,2026-03-19,E005
+1229,Puebla,Moto,Empresarial,7.0,2174.84,620.78,26/01/2026,E002
+1230,,coche,,-1.0,1220.47,367.94,29/04/2026,E004
+1231,,Moto,Empresarial,7.0,1587.29,406.49,03-28-2026,
+1232,,Camioneta,Individual,2.0,1880.4,668.77,07-07-2025,
+1233,Puebla,Camioneta,Individual,10.0,2885.88,766.41,2025-10-11,E003
+1234,queretaro centro,Remolque,,,2518.61,556.73,11-09-2025,E001
+1235,CDMX Norte,Coche,,7.0,1916.26,268.67,2026-01-22,E002
+1236,CDMX  Norte,coche,,,,,06-20-2025,
+1237,,coche,,3.0,2414.48,395.71,2026-04-22,E005
+1238,Monterrey,Moto,,5.0,2540.9,553.09,09-30-2025,E004
+1239,Guadalajara,Remolque,Individual,7.0,568.88,131.55,2025-10-26,E003
+1240,Querétaro Centro,coche,,5.0,1611.42,409.62,10-23-2025,E002
+1241,Querétaro Centro,coche,,3.0,2302.28,771.48,2025-03-17,
+1242,CDMX  Norte,Coche,Individual,4.0,84494.55,32518.25,31/07/2025,e001
+1243,CDMX  Norte,Remolque,,1.0,833.93,120.19,06-16-2025,e001
+1244,,coche,,7.0,1789.7,317.62,06-25-2025,E005
+1245,Monterrey,MOTO,individual,-1.0,2357.48,560.47,06-02-2025,E002
+1246,Guadalajara,,individual,4.0,1795.66,356.66,2025-06-28,E005
+1247,Guadalajara,Camioneta,Individual,,2082.18,603.87,2026-05-04,
+1248,CDMX Norte,Camioneta,Individual,5.0,1713.96,237.66,2025-12-02,E003
+1249,,Moto,Empresarial,,1747.29,241.85,2025-03-12,E001
+1250,CDMX  Norte,Moto,Individual,,1029.12,209.63,31/07/2025,E003
+1251,,Coche,Empresarial,1.0,2141.37,790.24,28/07/2025,e001
+1252,,Remolque,Empresarial,5.0,3238.56,491.28,30/11/2025,E005
+1253,CDMX  Norte,coche,Individual,3.0,1576.45,248.59,05/03/2026,E004
+1254,,Moto,individual,1.0,53548.1,7292.76,21/04/2026,E003
+1255,Guadalajara,Remolque,,3.0,1408.68,335.59,19/02/2026,E001
+1256,Monterrey,Moto,,5.0,,,2026-02-09,E003
+1257,CDMX  Norte,Moto,,10.0,961.49,241.36,02-18-2025,E002
+1258,CDMX Norte,Remolque,individual,4.0,81976.42,23639.55,2026-01-21,E003
+1259,Monterrey,Camioneta,Individual,5.0,1829.49,227.82,08/12/2025,E001
+1260,,Camioneta,Empresarial,10.0,1721.37,588.47,01-30-2026,E003
+1261,queretaro centro,MOTO,individual,7.0,1645.32,533.87,02/09/2025,E002
+1262,,MOTO,individual,10.0,1428.65,301.65,02-15-2026,e001
+1263,CDMX  Norte,,Empresarial,2.0,1396.93,342.75,2025-02-09,E005
+1264,queretaro centro,Coche,Empresarial,,739.37,176.53,08-15-2025,E001
+1265,CDMX  Norte,MOTO,,2.0,2756.81,893.87,21/08/2025,E002
+1266,Puebla,Remolque,Individual,,2203.59,558.62,01-12-2025,E004
+1267,Guadalajara,,Individual,4.0,,,2025-12-25,E001
+1268,Querétaro Centro,Coche,,1.0,1119.41,262.19,28/01/2026,e001
+1269,Puebla,Camioneta,,-1.0,1855.64,482.07,2025-02-11,e001
+1270,CDMX Norte,MOTO,individual,2.0,1232.65,262.78,03-07-2025,e001
+1271,CDMX  Norte,,Individual,1.0,1166.82,123.71,10-06-2025,E004
+1272,Puebla,,Empresarial,4.0,1057.12,209.57,25/04/2026,e001
+1273,queretaro centro,Coche,,1.0,1341.94,182.41,01-18-2025,E004
+1274,Querétaro Centro,Moto,Individual,10.0,1952.76,593.11,13/03/2025,E005
+1275,Guadalajara,Moto,individual,7.0,2437.39,820.79,09-24-2025,E002
+1276,Puebla,Camioneta,individual,1.0,1188.22,310.28,04-12-2026,E002
+1277,Puebla,coche,,1.0,1797.69,496.26,07-15-2025,
+1278,Monterrey,MOTO,,10.0,1491.65,206.26,08-31-2025,E002
+1279,CDMX  Norte,Camioneta,Empresarial,-1.0,2907.43,538.26,2025-10-13,E005
+1280,CDMX Norte,Remolque,Empresarial,5.0,2777.01,753.22,2026-03-10,E003
+1281,queretaro centro,coche,Empresarial,1.0,883.25,182.68,01-21-2025,
+1282,queretaro centro,Moto,Empresarial,-1.0,1819.38,311.42,2026-05-05,E001
+1283,CDMX  Norte,Moto,Individual,-1.0,1889.16,246.6,04-15-2025,E004
+1284,CDMX  Norte,coche,individual,5.0,1479.32,219.24,2025-06-07,E003
+1285,Monterrey,coche,,-1.0,1361.8,212.4,2026-01-25,
+1286,Monterrey,Moto,individual,7.0,1219.99,450.21,15/01/2026,E002
+1287,Querétaro Centro,Camioneta,,5.0,1418.38,175.98,2025-10-19,
+1288,CDMX  Norte,Remolque,individual,5.0,48.07,18.97,11-25-2025,e001
+1289,,Remolque,Empresarial,7.0,2279.25,304.53,2025-04-05,E005
+1290,Querétaro Centro,coche,Individual,2.0,2073.18,745.62,31/07/2025,E002
+1291,CDMX  Norte,Coche,Empresarial,1.0,1740.56,600.7,13/11/2025,e001
+1292,,MOTO,,1.0,76745.73,29072.26,09/01/2025,E005
+1293,Guadalajara,coche,individual,1.0,1427.19,381.1,2026-02-17,E002
+1294,queretaro centro,Coche,Empresarial,4.0,631.42,208.9,2025-05-17,
+1295,Puebla,Coche,individual,10.0,2180.35,340.38,04-26-2025,E003
+1296,queretaro centro,MOTO,Individual,2.0,1265.72,319.32,2025-01-29,e001
+1297,Querétaro Centro,MOTO,Empresarial,2.0,536.58,92.68,2025-10-17,
+1298,queretaro centro,coche,Individual,4.0,1981.81,369.78,09-01-2025,E003
+1299,Querétaro Centro,Coche,individual,,,,2025-01-09,E002
+1300,CDMX Norte,,,2.0,1002.6,244.98,03-04-2026,
+1301,Puebla,MOTO,individual,10.0,1987.42,516.29,01-06-2026,E001
+1302,Monterrey,Coche,Individual,10.0,1696.01,237.99,01-29-2026,E005
+1303,Puebla,,individual,1.0,1514.78,180.28,2025-09-09,E002
+1304,Monterrey,coche,,10.0,1378.62,419.72,2025-02-13,
+1305,Guadalajara,,Empresarial,2.0,2332.18,765.11,02-06-2026,e001
+1306,CDMX Norte,MOTO,,7.0,1293.66,289.2,2025-08-16,E003
+1307,Guadalajara,Coche,Empresarial,2.0,3503.69,717.07,09-20-2025,E004
+1308,queretaro centro,Coche,Individual,7.0,1918.81,296.21,2026-03-19,E004
+1309,Querétaro Centro,Camioneta,,10.0,1862.58,223.41,04-09-2026,E002
+1310,CDMX Norte,MOTO,,3.0,2141.63,755.03,2025-03-16,E001
+1311,CDMX Norte,Remolque,individual,10.0,2906.09,412.47,2025-05-09,E002
+1312,,coche,Empresarial,-1.0,1383.84,206.33,2025-06-20,
+1313,Puebla,,individual,-1.0,2211.83,330.18,05-14-2026,E005
+1314,CDMX Norte,Camioneta,individual,4.0,2180.44,560.2,2026-05-11,E003
+1315,Guadalajara,MOTO,,4.0,2524.44,524.2,2025-07-06,E001
+1316,CDMX  Norte,coche,Empresarial,,82663.98,19156.59,04-18-2025,E004
+1317,Guadalajara,,Individual,10.0,2463.33,524.89,2025-05-04,E003
+1318,CDMX Norte,MOTO,,10.0,490.45,159.04,2025-10-26,E004
+1319,Puebla,coche,Individual,7.0,1553.94,389.75,11-23-2025,E001
+1123,Guadalajara,Remolque,individual,1.0,1805.11,560.65,2025-12-13,E005
+1110,CDMX Norte,Remolque,Empresarial,,1483.28,319.69,22/05/2025,
+1080,,Remolque,,5.0,2254.36,343.36,23/05/2025,E004
+1131,,,individual,7.0,2562.27,657.67,14/03/2025,
+1132,CDMX  Norte,,,,1299.29,372.72,16/05/2025,E005
+1247,Guadalajara,Camioneta,Individual,,2082.18,603.87,2026-05-04,
+1242,CDMX  Norte,Coche,Individual,4.0,84494.55,32518.25,31/07/2025,e001
+1085,Monterrey,Remolque,individual,10.0,2189.29,755.67,2025-12-26,E004
+1259,Monterrey,Camioneta,Individual,5.0,1829.49,227.82,08/12/2025,E001
+1154,Monterrey,Coche,Empresarial,3.0,1840.96,657.13,29/06/2025,
+1092,Querétaro Centro,Moto,Empresarial,5.0,1958.4,201.24,01-27-2026,E004
+1275,Guadalajara,Moto,individual,7.0,2437.39,820.79,09-24-2025,E002
+1058,CDMX  Norte,Moto,Individual,1.0,809.24,110.02,22/08/2025,E004
+1088,queretaro centro,,Empresarial,5.0,791.97,162.17,29/12/2025,E005
+1286,Monterrey,Moto,individual,7.0,1219.99,450.21,15/01/2026,E002
+,,,,,,,,
+,,,,,,,,
